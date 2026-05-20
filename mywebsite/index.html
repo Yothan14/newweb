@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Roman Empire</title>
+    
+    <!-- Importing 'Cinzel' from Google Fonts: A typeface inspired by first-century Roman inscriptions -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600&display=swap" rel="stylesheet">
+ 
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <h1>THE ROMAN EMPIRE</h1>
+    <h2>The Roman Empire existed from 27 BCE to 476 CE</h2>
+    <h3>They invented concrete, which they used to build their vast civilization</h3>
+    <h4>They had a lot of fun</h4>
+ 
+    <div class="timeline-container">
+        <!-- The main horizontal line -->
+        <div class="timeline-line"></div>
+ 
+        <!-- Point 1 -->
+        <div class="timeline-point">
+            <div class="point-dot"></div>
+            <div class="point-label">Point 1</div>
+            <div class="image-placeholder">
+                <img src="1200px-Roman_Empire.png" alt="The Roman Empire during antiquity">
+                <span class="image-caption">The Roman Empire during antiquity</span>
+            </div>
+            <div class="point-text">
+    <p>Rome was the greatest civilization of the ancient world</p>
+</div>
+
+
+        </div>
+ 
+        <!-- Point 2 -->
+        <div class="timeline-point">
+            <div class="point-dot"></div>
+            <div class="point-label">Point 2</div>
+            <div class="image-placeholder">
+                <img src="4KMACEDONIAN.png" alt="The medieval Roman Empire - Byzantium">
+                <span class="image-caption">The medieval Roman Empire - Byzantium</span>
+            </div>
+            <div class="point-text">
+    <p>Byzantium was the dark age continuation of Rome</p>
+</div>
+        </div>
+ 
+        <!-- Point 3 -->
+        <div class="timeline-point">
+            <div class="point-dot"></div>
+            <div class="point-label">Point 3</div>
+            <div class="image-placeholder">
+                <img src="Holy_Roman_Empire_11th_century_map-en.svg" alt="Some people say this is not a Roman Empire, don't listen to them">
+                <span class="image-caption">Some people say this is not a Roman Empire, don't listen to them</span>
+            </div>
+            <div class="point-text">
+    <p>The Holy Roman Empire was the succesor to the western roman empire</p>
+</div>
+
+        </div>
+    </div>
+    <script>
+    document.querySelectorAll('.point-dot').forEach(dot => {
+        dot.addEventListener('click', () => {
+            const point = dot.closest('.timeline-point');
+            const textBox = point.querySelector('.point-text');
+
+            // Close all other open text boxes first
+            document.querySelectorAll('.point-text.active').forEach(open => {
+                if (open !== textBox) open.classList.remove('active');
+            });
+
+            // Toggle this one
+            textBox.classList.toggle('active');
+        });
+    });
+</script>
+ <div class="roman-paragraphs">
+    <p>The Roman Empire, which lasted from the 7th century BC to 476 AD, started out as a kingdom, then became a republic and finally an empire.</p>
+    <p>The Byzantine Empire, which was the direct continuation of Rome, lasted up until 1453. It was based in Greece and Anatolia.</p>
+    <p>The Holy Roman Empire was the successor of the Western Roman Empire in what is now Germany, Italy and parts of France. It lasted from 911 to 1806.</p>
+</div>
+</body>
+</html>

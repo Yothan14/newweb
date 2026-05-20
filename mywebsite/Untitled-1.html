@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="he" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HELLO WORLD!</title>
+    
+    <!-- ייבוא גופן בסגנון רומאי קלאסי מ-Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* עיצוב גוף הדף */
+        body {
+            /* רקע אדום כפי שביקשת */
+            background-color: #b30000; 
+            /* שימוש ב-Flexbox למרכוז הכותרת באמצע המסך בדיוק */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            overflow: hidden;
+        }
+
+        /* עיצוב הכותרת */
+        h1 {
+            /* שימוש בגופן הרומאי */
+            font-family: 'Cinzel', 'Times New Roman', serif;
+            /* גודל טקסט רספונסיבי וגדול במיוחד */
+            font-size: 12vw; 
+            font-weight: 900;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            
+            /* החלת טקסטורת הלבנים על הטקסט */
+            /* שימוש בתמונה של לבנים מאתר Unsplash */
+            background-image: url('https://images.unsplash.com/photo-1518640467707-6811f4a6ab73?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80');
+            background-size: cover;
+            background-position: center;
+            
+            /* שקיפות לטקסט עצמו כדי שהרקע (התמונה) יראה דרכו */
+            color: transparent;
+            -webkit-background-clip: text;
+            background-clip: text;
+
+            /* הוספת הצללה ליצירת אפקט תלת-ממדי ומובלט (כמו קיר לבנים) */
+            filter: drop-shadow(5px 5px 10px rgba(0, 0, 0, 0.7));
+            
+            /* אנימציה קטנה של הופעה (אופציונלי) */
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        /* אנימציה פשוטה */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.8); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        
+        /* התאמה למסכים קטנים (מובייל) */
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 18vw;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>HELLO WORLD!</h1>
+
+</body>
+</html>
